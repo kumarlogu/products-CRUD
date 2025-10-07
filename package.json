@@ -1,0 +1,17 @@
+{
+  "name": "product-crud-mvc",
+  "version": "1.0.0",
+  "description": "Node.js + MongoDB CRUD API for Product Management (MVC Pattern)",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "mongoose": "^8.7.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
